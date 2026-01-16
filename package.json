@@ -1,7 +1,7 @@
 {
-  "name": "@mhalder/qdrant-mcp-server",
-  "version": "1.5.0",
-  "description": "MCP server for semantic search using local Qdrant and Ollama (default) with support for OpenAI, Cohere, and Voyage AI",
+  "name": "@mhalder/qdrant-mcp-server-legacy",
+  "version": "1.5.0-legacy",
+  "description": "MCP server for semantic search using local Qdrant and Ollama with all-minilm:l6-v2 (384-dim) for legacy collections",
   "type": "module",
   "bin": {
     "qdrant-mcp-server": "build/index.js"
@@ -13,8 +13,7 @@
     "test:ui": "vitest --ui",
     "test:coverage": "vitest --coverage",
     "test:providers": "node scripts/verify-providers.js",
-    "type-check": "tsc --noEmit",
-    "prepare": "husky"
+    "type-check": "tsc --noEmit"
   },
   "keywords": [
     "mcp",
@@ -60,7 +59,7 @@
     "@semantic-release/git": "^10.0.1",
     "@semantic-release/github": "^11.0.6",
     "@semantic-release/npm": "^12.0.2",
-    "@types/express": "^5.0.3",
+    "@types/express": "^5.0.6",
     "@types/node": "^22.10.5",
     "@vitest/coverage-v8": "^2.1.8",
     "@vitest/ui": "^2.1.8",
@@ -68,6 +67,6 @@
     "semantic-release": "^24.2.9",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
-    "vitest": "^2.1.8"
+    "vitest": "^2.1.9"
   }
 }
